@@ -7,7 +7,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    {% seo %}
+    <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+    {% seo title=false %}
     {% feed_meta %}
   </head>
   <body>
