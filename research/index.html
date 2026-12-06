@@ -1,0 +1,28 @@
+---
+layout: default
+title: Research
+---
+<section class="section" id="publications">
+  <h2 class="label">Publications</h2>
+  <ul class="pubs">
+    {% for pub in site.data.publications %}
+    <li class="pub">
+      <span class="pub-venue mono muted">{{ pub.venue }}</span>
+      <a class="pub-title" href="{{ pub.url }}">{{ pub.title }}</a>
+      <span class="pub-authors muted">{{ pub.authors }}</span>
+      {% if pub.pdf %}<a class="pub-pdf mono" href="{{ pub.pdf | relative_url }}">pdf</a>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section" id="thesis">
+  <h2 class="label">Thesis</h2>
+  <ul class="pubs">
+    <li class="pub">
+      <span class="pub-venue mono muted">PhD</span>
+      <span class="pub-title">Explainable Runtime Monitoring</span>
+      <a class="pub-pdf mono" href="{{ '/thesis/phd-thesis.pdf' | relative_url }}">pdf</a>
+    </li>
+  </ul>
+</section>

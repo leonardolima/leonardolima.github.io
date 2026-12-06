@@ -1,6 +1,34 @@
----
-# Exclude directories and/or files from the conversion. These exclusions are relative to the site's source directory and cannot be outside the source directory.
-exclude: ['Gemfile', 'Gemfile.lock']
+title: Leonardo Lima
+description: PhD fellow in Computer Science at the University of Copenhagen. Formal methods, runtime verification and OCaml.
+author: Leonardo Lima
+lang: en
 
-# Serve the website from this URL
-url: https://www.excludedmiddle.net
+# The domain comes from the CNAME file
+url: https://nameless.computer
+baseurl: ""
+
+# Blog posts live in _posts/ as YYYY-MM-DD-title.md
+permalink: /blog/:year/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+highlighter: rouge
+
+# All three are built into GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - shell.nix
+  - _script
+  - vendor

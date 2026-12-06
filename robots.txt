@@ -1,4 +1,6 @@
-Sitemap: http://tatey.com/sitemap.xml
-
+---
+---
 User-agent: *
-Disallow: /images/
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}

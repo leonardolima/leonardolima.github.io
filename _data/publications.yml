@@ -1,0 +1,42 @@
+# Newest first. `pdf` is a path in this repo; `url` is the publisher's page.
+- venue: CAV'24
+  title: Proactive Real-Time First-Order Enforcement
+  url: https://doi.org/10.1007/978-3-031-65630-9_8
+  authors: F. Hublet, L. Lima, D. Basin, S. Krstić, D. Traytel
+  pdf: /papers/2024cav.pdf
+
+- venue: TACAS'24
+  title: Explainable Online Monitoring of Metric First-Order Temporal Logic
+  url: https://doi.org/10.1007/978-3-031-57246-3_16
+  authors: L. Lima, J. J. Huerta y Munive, D. Traytel
+  pdf: /papers/2024tacas.pdf
+
+- venue: TACAS'23
+  title: Explainable Online Monitoring of Metric Temporal Logic
+  url: https://doi.org/10.1007/978-3-031-30820-8_28
+  authors: L. Lima, A. Herasimau, M. Raszyk, D. Traytel, S. Yuan
+  pdf: /papers/2023tacas.pdf
+
+- venue: TCS'19
+  title: Formalized Meta-Theory of Sequent Calculi for Substructural Logics
+  url: https://doi.org/10.1016/j.tcs.2019.02.023
+  authors: K. Chaudhuri, L. Lima, G. Reis
+  pdf: /papers/2017entcs.pdf
+
+- venue: WoF'15
+  title: Towards the Automated Generation of Focused Proof Systems
+  url: http://dx.doi.org/10.4204/EPTCS.197.1
+  authors: V. Nigam, G. Reis, L. Lima
+  pdf: /papers/2015wof.pdf
+
+- venue: IJCAR'14
+  title: "Quati: An Automated Tool for Proving Permutation Lemmas"
+  url: http://dx.doi.org/10.1007/978-3-319-08587-6_18
+  authors: V. Nigam, G. Reis, L. Lima
+  pdf: /papers/2014ijcar.pdf
+
+- venue: ICLP'13
+  title: Checking Proof Transformations with ASP
+  url: https://repositum.tuwien.at/handle/20.500.12708/85717
+  authors: V. Nigam, G. Reis, L. Lima
+  pdf: /papers/2013iclp.pdf

@@ -4,6 +4,5 @@ _site
 .jekyll-metadata
 .bundle
 Gemfile.lock
-Gemfile
 vendor
 .DS_Store
