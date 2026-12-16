@@ -1,7 +1,7 @@
 /* Compact layout: IBM Plex Sans for text, IBM Plex Mono for labels, dates and venues. */
 
 :root {
-  /* Colours of the original site: dark background, white text, green links */
+  /* Dark background, white text, green links */
   --bg: #1b2021;
   --ink: #ffffff;
   --ink-2: #c9cfcf;
@@ -35,7 +35,7 @@ a {
   color: var(--link);
   text-decoration: none;
 }
-/* As on the original site: hovering a link swaps its colours */
+/* Hovering a link swaps its colours */
 a:hover, a:focus-visible { color: var(--bg); background: var(--link); }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 
