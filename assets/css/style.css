@@ -230,17 +230,44 @@ ul { margin: 0; padding: 0; list-style: none; }
 .redirect .label { font-size: 13px; }
 
 .redirect-form { display: flex; flex-direction: column; gap: 6px; max-width: 320px; }
+/* The input and the submit button share one underline */
+.redirect-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.redirect-field:focus-within { border-bottom-color: var(--link); }
 .redirect-input {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   padding: 2px 0;
   border: 0;
-  border-bottom: 1px solid var(--rule);
   border-radius: 0;
   background: transparent;
   color: var(--ink);
   font-family: var(--mono);
-  font-size: 15px;
+  font-size: 16px;           /* below 16px, iOS zooms in on focus */
   line-height: 19px;
 }
-.redirect-input:focus { outline: none; border-bottom-color: var(--link); }
+.redirect-input:focus { outline: none; }
+.redirect-submit {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--link);
+  cursor: pointer;
+}
+.redirect-submit:hover, .redirect-submit:focus-visible { color: var(--bg); background: var(--link); }
+.redirect-submit:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .redirect-msg { min-height: 1.55em; font-size: 12px; }
+
+@media (max-width: 640px) {
+  .redirect-submit { width: 44px; height: 44px; }   /* 44px tap target */
+}

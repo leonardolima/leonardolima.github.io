@@ -22,9 +22,17 @@
 <main class="redirect">
   <h2 class="label"><label for="redirect-input">{{ page.prompt | escape }}</label></h2>
   <form class="redirect-form" id="redirect-form" autocomplete="off">
-    <input class="redirect-input" id="redirect-input" type="text" name="answer"
-           autofocus spellcheck="false" autocapitalize="off" autocorrect="off"
-           aria-describedby="redirect-msg">
+    <div class="redirect-field">
+      <input class="redirect-input" id="redirect-input" type="text" name="answer"
+             autofocus spellcheck="false" autocapitalize="off" autocorrect="off"
+             enterkeyhint="go" aria-describedby="redirect-msg">
+      <button class="redirect-submit" type="submit" aria-label="Submit">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"
+             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+          <path d="M4 12h15M13 6l6 6-6 6"/>
+        </svg>
+      </button>
+    </div>
     <p class="redirect-msg mono muted" id="redirect-msg" aria-live="polite"></p>
   </form>
 </main>
