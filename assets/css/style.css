@@ -216,3 +216,31 @@ ul { margin: 0; padding: 0; list-style: none; }
   .post-nav { flex-direction: column; gap: 0; }
   .post-nav a { padding: 10px 0; align-self: flex-start; }
 }
+
+/* Redirect pages (_redirects/): only the question, centred */
+
+.redirect-page {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 24px;
+}
+.redirect { display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 320px; }
+.redirect .label { font-size: 13px; }
+
+.redirect-form { display: flex; flex-direction: column; gap: 6px; max-width: 320px; }
+.redirect-input {
+  width: 100%;
+  padding: 2px 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 19px;
+}
+.redirect-input:focus { outline: none; border-bottom-color: var(--link); }
+.redirect-msg { min-height: 1.55em; font-size: 12px; }

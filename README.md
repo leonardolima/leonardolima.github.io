@@ -29,6 +29,25 @@ in the RSS feed (`/feed.xml`). Unfinished posts can go in `_drafts/` (without a 
 - Layout: `_layouts/default.html` (all pages), `_layouts/about.html` (homepage) and `_layouts/post.html` (posts)
 - Styles: `assets/css/style.css`
 
+## Redirects
+
+`_redirects/` holds redirects behind a question. Each file `_redirects/<name>.md`
+becomes a page at `/<name>/` that shows `prompt` and, when `answer` is typed
+(any case), redirects to `target`:
+
+```markdown
+---
+prompt: Sniff?
+answer: sniff
+target: https://example.com/
+---
+```
+
+Add `permalink: /some/path/` to serve it elsewhere. `_redirects/_example.md` is
+a template and is not published. These pages are left out of the sitemap and
+marked `noindex`, but the answer and target can still be read from the page
+source, so don't use them to hide anything sensitive.
+
 ## Running locally
 
 Needs Ruby and Bundler (`nix-shell` provides both).

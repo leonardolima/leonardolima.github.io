@@ -1,0 +1,51 @@
+---
+---
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <title>{{ page.prompt | escape }}</title>
+  </head>
+  <body class="redirect-page">
+{%- comment -%}
+  A redirect behind a question: typing `answer` (any case) sends the visitor to
+  `target`. The target is stored reversed so the plain URL does not sit in the page
+  source for crawlers. This is not encryption: anyone reading the source can
+  recover it.
+{%- endcomment -%}
+<main class="redirect">
+  <h2 class="label"><label for="redirect-input">{{ page.prompt | escape }}</label></h2>
+  <form class="redirect-form" id="redirect-form" autocomplete="off">
+    <input class="redirect-input" id="redirect-input" type="text" name="answer"
+           autofocus spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-describedby="redirect-msg">
+    <p class="redirect-msg mono muted" id="redirect-msg" aria-live="polite"></p>
+  </form>
+</main>
+<script>
+  (function () {
+    var answer = {{ page.answer | downcase | jsonify }};
+    var target = {{ page.target | split: "" | reverse | join: "" | jsonify }}.split("").reverse().join("");
+    var form = document.getElementById("redirect-form");
+    var input = document.getElementById("redirect-input");
+    var msg = document.getElementById("redirect-msg");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (input.value.trim().toLowerCase() === answer) {
+        msg.textContent = "";
+        window.location.replace(target);
+      } else {
+        msg.textContent = "Oh no! Try again <3";
+        input.select();
+      }
+    });
+  })();
+</script>
+  </body>
+</html>

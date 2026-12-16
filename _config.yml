@@ -25,6 +25,19 @@ plugins:
 feed:
   path: feed.xml
 
+# Redirects behind a question: one file per redirect in _redirects/ (see _redirects/_example.md)
+collections:
+  redirects:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      type: redirects
+    values:
+      layout: redirect
+      sitemap: false
+
 exclude:
   - Gemfile
   - Gemfile.lock
