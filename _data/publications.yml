@@ -1,4 +1,10 @@
 # Newest first. `pdf` is a path in this repo; `url` is the publisher's page.
+- venue: CAV'25
+  title: Scaling Up Proactive Enforcement
+  url: https://doi.org/10.1007/978-3-031-98682-6_19
+  authors: F. Hublet, L. Lima, D. Basin, S. Krstić, D. Traytel
+  pdf: /papers/2025cav.pdf
+  
 - venue: CAV'24
   title: Proactive Real-Time First-Order Enforcement
   url: https://doi.org/10.1007/978-3-031-65630-9_8
